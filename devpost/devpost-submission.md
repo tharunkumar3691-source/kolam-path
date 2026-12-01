@@ -8,19 +8,19 @@ Copy each part into the Devpost form. Lines marked **YOUR CALL** ask for your ow
 
 **Name:** Kolam Path
 
-**Tagline (short):** Learn the sikku kolam (muggu) on your real floor: one glowing loop at a time, one line, never lifted.
+**Tagline (short):** Learn the sikku kolam (floor art) on your real floor: one glowing loop at a time, one line, never lifted.
 
 **Built with (tags):** lens-studio, specs, spectacles-interaction-kit, ui-kit, leaf, clad, claude-code, typescript
 
 ### Inspiration
-Every morning across South India, a kolam (muggu in Telugu) is drawn at the doorstep in rice powder. The hardest kind, the sikku kolam, follows one rule: a single line loops around every dot of a grid and never lifts off the floor. A picture shows only the finished pattern, not how the line travels, so most people learn it by watching someone else draw it. On a phone, one hand holds the screen and your eyes jump between the screen and the floor, while both hands are needed for the powder.
+Every morning across South India, a kolam (floor art) is drawn at the doorstep in rice powder. The hardest kind, the sikku kolam, follows one rule: a single line loops around every dot of a grid and never lifts off the floor. A picture shows only the finished pattern, not how the line travels, so most people learn it by watching someone else draw it. On a phone, one hand holds the screen and your eyes jump between the screen and the floor, while both hands are needed for the powder.
 
 ### What it does
 Kolam Path puts the dot grid on your real floor, at real size with dots 15 cm apart, and lights up only the next loop to draw.
 - You draw the glowing loop with powder, then pinch **Done**. The loop turns to white powder, the point where it joins the next loop pulses, and the rule "One line, never lifted" appears.
 - **Undo** takes back the last loop.
-- When the muggu is finished, the Lens traces the whole line once from start to end, so you see it really was one unbroken line. Then it sparkles.
-- A session teaches two muggus: a 5x5 sikku kolam split into 8 loops, then a different 4x4 one in 6 loops, to the left of the first. Done and Undo glide over to the second grid. Undo on the second muggu never touches the first, and at the end both sparkle together.
+- When the floor art is finished, the Lens traces the whole line once from start to end, so you see it really was one unbroken line. Then it sparkles.
+- A session teaches two floor arts: a 5x5 sikku kolam split into 8 loops, then a different 4x4 one in 6 loops, to the left of the first. Done and Undo glide over to the second grid. Undo on the second floor art never touches the first, and at the end both sparkle together.
 
 **Who it's for:** anyone who wants to learn kolam but has no one to watch: people who moved away from home, kids, and beginners who only know simple dot patterns.
 
@@ -30,7 +30,7 @@ Kolam Path puts the dot grid on your real floor, at real size with dots 15 cm ap
 - **Planning:** the Devpost Learn skill pack's plan-lens skill interviewed me and wrote the design brief (`devpost/design-brief.md`), covering the one spatial moment, why it belongs on glasses, where everything sits in centimetres, and the done criteria. After watching the first demo, I added "Revision 2: a second kolam" to the brief.
 - **Build:** Claude Code, with the CLAD plugin, built the Lens in Lens Studio 5.25 through the Lens Studio MCP: scripts, scene, materials and preview checks. The sikku patterns are generated as "mirror curves" on the dot grid and validated at startup: one closed line, every dot encircled, no dot crossed.
 - **Interaction:** Spectacles Interaction Kit and UI Kit provide the pinchable Done and Undo buttons.
-- **Testing:** 8 LEAF scenarios run in the Lens Studio preview, and all 8 pass: the start grid, Done, Undo, finish and sparkle, a simulated hand reaching Done, the second grid appearing, Undo on the second grid leaving the first untouched, and both muggus sparkling.
+- **Testing:** 8 LEAF scenarios run in the Lens Studio preview, and all 8 pass: the start grid, Done, Undo, finish and sparkle, a simulated hand reaching Done, the second grid appearing, Undo on the second grid leaving the first untouched, and both floor arts sparkling.
 
 ### Challenges we ran into
 - Getting signed in to Lens Studio so CLAD could work.
