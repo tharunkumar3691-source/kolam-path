@@ -13,7 +13,7 @@ Copy each part into the Devpost form. Lines marked **YOUR CALL** ask for your ow
 **Built with (tags):** lens-studio, specs, spectacles-interaction-kit, ui-kit, leaf, clad, claude-code, typescript
 
 ### Inspiration
-Every morning across South India, a kolam (floor art) is drawn at the doorstep in rice powder. The hardest kind, the sikku kolam, follows one rule: a single line loops around every dot of a grid and never lifts off the floor. A picture shows only the finished pattern, not how the line travels, so most people learn it by watching someone else draw it. On a phone, one hand holds the screen and your eyes jump between the screen and the floor, while both hands are needed for the powder.
+Every morning across South India, a kolam (floor art) is drawn at the doorstep in rangoli powder. The hardest kind, the sikku kolam, follows one rule: a single line loops around every dot of a grid and never lifts off the floor. A picture shows only the finished pattern, not how the line travels, so most people learn it by watching someone else draw it. On a phone, one hand holds the screen and your eyes jump between the screen and the floor, while both hands are needed for the powder.
 
 ### What it does
 Kolam Path puts the dot grid on your real floor, at real size with dots 15 cm apart, and lights up only the next loop to draw.
