@@ -1,0 +1,50 @@
+- !<AssetImportMetadata/3e3a543e-12f3-4bd9-872c-4d27199e582b>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 56f0ecd4-6ddb-4bd0-b3f7-2bc1bb38bfe4
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 56f0ecd4-6ddb-4bd0-b3f7-2bc1bb38bfe4
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> ab5df73f-c8ea-40ff-8164-e469f0229bc9
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/ab5df73f-c8ea-40ff-8164-e469f0229bc9>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 4c1c7be0-712b-40cf-8bdd-6726d01256f1
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    onlyScenarios: false
+    startDelaySeconds: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - startDelaySeconds: 2.500000
+      onlyScenarios: ""
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input float startDelaySeconds = 2.5 {"hint":"Seconds to wait after the Lens starts before running scenarios"}'
+    - '// @input string onlyScenarios {"hint":"Comma-separated scenario ids to run (in suite order). Empty = the full suite."}'

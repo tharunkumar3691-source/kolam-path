@@ -1,0 +1,61 @@
+- !<AssetImportMetadata/6ad7a8cb-fda1-44de-8a2a-8f534a3d5632>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> cdae9a59-7b13-47e2-b54a-b85d2ddb365d
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> cdae9a59-7b13-47e2-b54a-b85d2ddb365d
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> e3dc87bc-d286-4fb2-a0e1-c9a96ec4c2ce
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/e3dc87bc-d286-4fb2-a0e1-c9a96ec4c2ce>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: f773cd76-afe8-49d6-87e6-9e4af05d71de
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    fadeSeconds: false
+    letterHeightCm: false
+    ruleText: false
+    textColor: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - ruleText: "One line, never lifted"
+      letterHeightCm: !<float> 4.000000
+      textColor: !<Vec4> {x: 0.920000, y: 0.970000, z: 1.000000, w: 1.000000}
+      fadeSeconds: !<float> 1.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">KolamRuleTextUI – the sikku rule, floating above the grid</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">Settings</span>"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input string ruleText = "One line, never lifted" {"hint":"The rule shown above the far edge of the grid"}'
+    - '// @input float letterHeightCm = 4 {"hint":"Approximate letter height in cm (brief: about 4 cm)", "widget":"slider", "min":1, "max":10, "step":0.5}'
+    - '// @input vec4 textColor = "{0.92, 0.97, 1.0, 1.0}" {"hint":"Text colour — keep it light; the display is additive, so dark text disappears", "widget":"color"}'
+    - '// @input float fadeSeconds = 1 {"hint":"Seconds the fade-out takes", "widget":"slider", "min":0.1, "max":3, "step":0.1}'
+    - '// @ui {"widget":"group_end"}'

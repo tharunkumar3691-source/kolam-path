@@ -1,0 +1,123 @@
+- !<AssetImportMetadata/28f765a4-27a8-41d6-8302-c7f6e39ca2f6>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> c73d0fc4-0316-4a05-8d3f-0df0ec293ca5
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> c73d0fc4-0316-4a05-8d3f-0df0ec293ca5
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 37d23ffb-143d-480d-8352-6403ce77d1ba
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/37d23ffb-143d-480d-8352-6403ce77d1ba>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 068f7cf9-ed57-4c4c-9d14-317903a89c8f
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    buttonsUI: false
+    cameraObject: false
+    chimeVolume: false
+    doneChime: false
+    dotSpacingCm: false
+    eyeHeightCm: false
+    finishChime: false
+    glowColor: false
+    grid: false
+    gridGapCm: false
+    lineMaterial: false
+    lineWidthCm: false
+    loopCount: false
+    powderColor: false
+    ruleShowSeconds: false
+    ruleTextUI: false
+    secondKolamDelaySeconds: false
+    secondLoopCount: false
+    secondRuleTextShiftCm: false
+    traceSeconds: false
+    transitionSeconds: false
+    undoTick: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - lineMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      grid: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      buttonsUI: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      ruleTextUI: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      doneChime: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      finishChime: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      undoTick: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      dotSpacingCm: !<float> 15.000000
+      lineWidthCm: 1.500000
+      loopCount: !<float> 8.000000
+      glowColor: !<Vec4> {x: 0.250000, y: 0.950000, z: 1.000000, w: 1.000000}
+      powderColor: !<Vec4> {x: 0.950000, y: 0.930000, z: 0.860000, w: 1.000000}
+      eyeHeightCm: !<float> 160.000000
+      ruleShowSeconds: !<float> 3.000000
+      traceSeconds: !<float> 3.000000
+      chimeVolume: 0.800000
+      secondLoopCount: !<float> 6.000000
+      gridGapCm: !<float> 30.000000
+      secondKolamDelaySeconds: !<float> 3.000000
+      transitionSeconds: 1.200000
+      secondRuleTextShiftCm: !<float> 15.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">KolamController – guided sikku kolam on the floor</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">References</span>"}'
+    - '// @ui {"widget":"group_start", "label":"References"}'
+    - '// @input Asset.Material lineMaterial {"hint":"Unlit base material; cloned per loop / dot / effect and switched to additive at runtime"}'
+    - '// @input SceneObject grid {"hint":"Authored floor anchor for the first dot grid (its position = grid centre on the floor)"}'
+    - '// @input AssignableType_1 buttonsUI {"hint":"Done / Undo buttons view"}'
+    - '// @input AssignableType_2 ruleTextUI {"hint":"Floating rule text view"}'
+    - "// @input SceneObject cameraObject {\"hint\":\"The tracked camera; used to find the user's feet and to face the controls toward them\"}"
+    - '// @input Asset.AudioTrackAsset doneChime {"hint":"Soft chime played from the grid on each Done"}'
+    - '// @input Asset.AudioTrackAsset finishChime {"hint":"Bigger chime played when a kolam is finished"}'
+    - '// @input Asset.AudioTrackAsset undoTick {"hint":"Soft tick played on a successful Undo"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">Settings</span>"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input float dotSpacingCm = 15 {"hint":"Distance between neighbouring dots in cm (brief: 15 cm)", "widget":"slider", "min":8, "max":25, "step":0.5}'
+    - '// @input float lineWidthCm = 1.5 {"hint":"Width of the kolam line on the floor in cm (brief: about 1.5 cm)", "widget":"slider", "min":0.5, "max":4, "step":0.1}'
+    - "// @input float loopCount = 8 {\"hint\":\"How many consecutive loops the first kolam's line is split into (brief: about 8)\", \"widget\":\"slider\", \"min\":4, \"max\":12, \"step\":1}"
+    - '// @input vec4 glowColor = "{0.25, 0.95, 1.0, 1.0}" {"hint":"Colour of the loop to draw next", "widget":"color"}'
+    - '// @input vec4 powderColor = "{0.95, 0.93, 0.86, 1.0}" {"hint":"Colour of finished loops (white kolam powder)", "widget":"color"}'
+    - '// @input float eyeHeightCm = 160 {"hint":"Eye height above the floor in cm; the grid is placed this far below the starting head position", "widget":"slider", "min":100, "max":200, "step":1}'
+    - '// @input float ruleShowSeconds = 3 {"hint":"Seconds the rule text stays up at the start and after each Done before fading", "widget":"slider", "min":1, "max":8, "step":0.5}'
+    - '// @input float traceSeconds = 3 {"hint":"Seconds for a finished line to trace itself from start to end", "widget":"slider", "min":1, "max":8, "step":0.5}'
+    - '// @input float chimeVolume = 0.8 {"hint":"Volume of the chimes and undo tick", "widget":"slider", "min":0, "max":1, "step":0.05}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">Second kolam (revision 2)</span>"}'
+    - '// @ui {"widget":"group_start", "label":"Second kolam"}'
+    - "// @input float secondLoopCount = 6 {\"hint\":\"How many consecutive loops the second (4x4) kolam's line is split into (brief: about 6)\", \"widget\":\"slider\", \"min\":3, \"max\":10, \"step\":1}"
+    - "// @input float gridGapCm = 30 {\"hint\":\"Gap in cm between the first grid's left dots and the second grid's right dots (brief: 30 cm)\", \"widget\":\"slider\", \"min\":10, \"max\":60, \"step\":1}"
+    - '// @input float secondKolamDelaySeconds = 3 {"hint":"Seconds to wait after the first kolam sparkles before the second grid appears (brief: about 3 s)", "widget":"slider", "min":0, "max":8, "step":0.5}'
+    - '// @input float transitionSeconds = 1.2 {"hint":"Seconds for the second grid to fade in and for the buttons to glide over", "widget":"slider", "min":0.2, "max":3, "step":0.1}'
+    - "// @input float secondRuleTextShiftCm = 15 {\"hint\":\"Shift the second kolam's rule text this far left (away from the buttons) so it never overlaps the Done label\", \"widget\":\"slider\", \"min\":0, \"max\":40, \"step\":1}"
+    - '// @ui {"widget":"group_end"}'
