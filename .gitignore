@@ -21,3 +21,8 @@ Support/
 .icon_tmp/
 tempAssetGen/
 .clad/
+
+# Video docs: kept on this PC only, never pushed (removed from history 2026-12-02)
+devpost/demo-video-script.md
+devpost/youtube-upload.md
+devpost/*.local.md
